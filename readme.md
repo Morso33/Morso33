@@ -1,8 +1,8 @@
 ### General Information
 
-My name is Tom, I'm a software developer based in Finland. I have been programming since 2019, and I am currently pursuing my Bachelor's Degree in Software Engineering (second year). I have experience in developing full-stack web applications and desktop applications, Reverse Engineering, Malware Analysis and deploying projects with hundreds of concurrent users, alone and in groups. My main interest for the past few years has been writing backends for web services, using NodeJS.
+My name is Tom, I'm a software developer based in Finland. I have been programming since 2019, and I am currently pursuing my Bachelor's Degree in Software Engineering (third year). I have experience in developing full-stack web applications and desktop applications, Reverse Engineering, Malware Analysis and deploying projects with hundreds of concurrent users, alone and in groups. My main interest for the past few years has been writing backends for web services, using NodeJS.
 
-I am self-taught in reverse engineering (2022–2025).
+I am self-taught in reverse engineering. (Windows applications, API's, .NET, Windows Kernel)
 
 I have a strong and consistent interest in programming, and have multiple side projects spanning from 2020-present.
 
